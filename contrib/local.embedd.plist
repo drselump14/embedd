@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- sed "s|HOME_DIR|$HOME|g" contrib/local.embedd.plist > ~/Library/LaunchAgents/local.embedd.plist
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.embedd.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>local.embedd</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/local/bin/embedd</string>
+    <string>serve</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardErrorPath</key><string>HOME_DIR/Library/Logs/embedd.log</string>
+</dict>
+</plist>

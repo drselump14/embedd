@@ -1,0 +1,19 @@
+# embedd vocab: your words -> plain meanings, appended before embedding.
+# Edit freely; embedd reloads it on the next request. Only changes to terms or
+# meanings make clients re-embed (comments, order and layout don't).
+
+azan: [prayer times, adhan, call to prayer, salat]
+csess: [claude code session search, resume sessions]
+claude-mem: [claude code memory plugin, session summaries, observations]
+mailsync: [email sync, imap, mail]
+neomutt: [email client, mail]
+khal: [calendar]
+qkal: [calendar]
+wtui: [whatsapp]
+mtui: [messages, sms, imessage]
+sptlrx: [song lyrics]
+hyper: [hotkey, keyboard shortcut]
+skhd: [hotkey daemon, keyboard shortcut]
+yabai: [window manager, tiling]
+oama: [oauth token, login]
+ha: [home assistant, smart home]
